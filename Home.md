@@ -1,7 +1,3 @@
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
 Basics
 
 
@@ -137,7 +133,7 @@ When SELinux denies an action, an Access Vector Cache (AVC) message is logged to
 
 
 ausearch -m AVC,USER_AVC -ts recent
-# The -m option specifies what kind of information ausearch returns.The -ts option specifies the time stamp. For example -ts recentreturns AVC messages from the last 10 minutes or -ts today returns messages from the whole day.Looking at rules
+/# The -m option specifies what kind of information ausearch returns.The -ts option specifies the time stamp. For example -ts recentreturns AVC messages from the last 10 minutes or -ts today returns messages from the whole day.Looking at rules
 
 
 
@@ -161,7 +157,7 @@ journalctl -t setroubleshoot --since=14:20
 
 The Z option is also used with other commands, such as ls, cp, id, and others. For instance, to view your security context:
 
-# id -Z
+/# id -Z
 
 
 
@@ -366,15 +362,15 @@ Creating policies
 
 semanageto add a new context:
 
-# semanage fcontext -a -t httpd_sys_content_t '/srv/www(/.*)?'
-# semanage fcontext -l | grep '/srv/www'
+/# semanage fcontext -a -t httpd_sys_content_t '/srv/www(/.*)?'
+/# semanage fcontext -l | grep '/srv/www'
 /srv/www(/.*)?                                     all files          system_u:object_r:httpd_sys_content_t:s0
 Restore Linux context:
 
 https://www.thegeekstuff.com/2017/05/restorecon-examples/
 
 restorecon tool is used to set default contexts on files and directories, according to policy. 
-# restorecon -Rv /srv/www
+/# restorecon -Rv /srv/www
 
 
 
