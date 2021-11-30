@@ -135,7 +135,7 @@ When SELinux denies an action, an Access Vector Cache (AVC) message is logged to
 
 
 ausearch -m AVC,USER_AVC -ts recent
-# The -m option specifies what kind of information ausearch returns.The -ts option specifies the time stamp. For example -ts recentreturns AVC messages from the last 10 minutes or -ts today returns messages from the whole day.Looking at rules
+\# The -m option specifies what kind of information ausearch returns.The -ts option specifies the time stamp. For example -ts recentreturns AVC messages from the last 10 minutes or -ts today returns messages from the whole day.Looking at rules
 
 
 
