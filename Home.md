@@ -2,7 +2,7 @@
 
 Basics
 
-
+![test2](file:///C:/Users/rando/Downloads/Image_created_with_a_mobile_phone.png)
 
 
 SELinux uses a modular design for its policies, similar as how the Linux kernel uses modules
