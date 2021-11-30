@@ -374,7 +374,7 @@ https://www.thegeekstuff.com/2017/05/restorecon-examples/
 restorecon tool is used to set default contexts on files and directories, according to policy. 
 \# restorecon -Rv /srv/www
 
-$# test
+# test
 
 
 
